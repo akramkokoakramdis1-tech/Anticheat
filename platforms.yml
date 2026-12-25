@@ -1,0 +1,2 @@
+java:    {max-cps: 18, reach-tolerance: 0.4, speed-limit: 0.45, hover-ticks: 20}
+bedrock: {max-cps: 25, reach-tolerance: 1.0, speed-limit: 0.60, hover-ticks: 35}

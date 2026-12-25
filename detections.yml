@@ -1,0 +1,8 @@
+# max-confidence: the most one check can reach alone. Below confidence.high it never freezes by itself.
+reach:       {enabled: true, vl: 1, max-confidence: 85}
+autoclicker: {enabled: true, vl: 1, max-confidence: 70, min-stddev-ms: 8}
+multiaura:   {enabled: true, vl: 1, max-confidence: 70}
+speed:       {enabled: true, vl: 1, max-confidence: 80}
+hover:       {enabled: true, vl: 1, max-confidence: 80}
+fastplace:   {enabled: true, vl: 1, max-confidence: 60, max-per-second: 18}
+cheststealer: {enabled: true, vl: 1, max-confidence: 60, slots-per-300ms: 8}

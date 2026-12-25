@@ -1,0 +1,5 @@
+enabled: true
+high-seconds: 2
+critical-seconds: 3
+manual-seconds: 10
+cooldown-seconds: 10

@@ -1,0 +1,9 @@
+# Keep this file private. A blank entry falls back to "general".
+webhooks:
+  general: ""
+  combat: ""
+  movement: ""
+  inventory: ""
+  player: ""
+  critical: ""
+  freeze: ""

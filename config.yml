@@ -1,0 +1,11 @@
+# Detections are ignored while TPS is below this or ping is above this.
+min-tps: 18
+max-ping: 300
+vl-decay-per-second: 0.1
+evidence-window-seconds: 60
+confidence: {medium: 50, high: 75, critical: 90}
+alerts:
+  enabled: true
+  min-confidence: 50
+  cooldown-seconds: 10
+  categories: {combat: true, movement: true, player: true, inventory: true}

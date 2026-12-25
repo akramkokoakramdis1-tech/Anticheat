@@ -1,0 +1,6 @@
+type: sqlite   # or mysql
+sqlite-file: data.db
+mysql:
+  url: jdbc:mysql://localhost:3306/anticheat
+  user: anticheat
+  password: ""

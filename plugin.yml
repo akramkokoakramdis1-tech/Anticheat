@@ -1,0 +1,18 @@
+name: AntiCheat
+version: 0.1.0
+main: dev.anticheat.plugin.AntiCheatPlugin
+api-version: '26.3'
+softdepend: [floodgate, Geyser-Spigot]
+libraries:
+  - org.xerial:sqlite-jdbc:3.44.1.0
+  - com.mysql:mysql-connector-j:9.1.0
+commands:
+  anticheat:
+    description: AntiCheat administration
+    aliases: [ac]
+permissions:
+  anticheat.view: {default: op}
+  anticheat.alerts: {default: op}
+  anticheat.freeze: {default: op}
+  anticheat.reload: {default: op}
+  anticheat.bypass: {default: false}
